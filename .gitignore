@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+__pycache__/
+*.pyc
+cache/
+logs/
+.venv
+*.py[oc]
+build/
+wheels/
+*.egg-info
